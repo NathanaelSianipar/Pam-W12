@@ -9,3 +9,5 @@ Refleksi 2
 Refleksi 3
 1. Jika close() tidak ditimpa, resource yang digunakan repository dapat tetap terbuka atau subscription dapat terus berjalan. Hal tersebut berisiko menimbulkan penggunaan resource yang tidak perlu, proses audio yang tidak berhenti, atau masalah saat plugin digunakan  cenari.
 2. Penghapusan file dan pembaruan notes.json perlu dilakukan sebagai satu alur karena keduanya mewakili data yang sama. Jika file dihapus tetapi indeks tidak diperbarui, catatan dapat menunjuk ke file yang tidak ada. Jika indeks dihapus tetapi file tertinggal, penyimpanan menjadi berisi file yang tidak lagi digunakan.
+
+sekian dari saya terimakasih
